@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeLanceHub - Minor Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Responsive Navbar -->
+   <!-- Responsive Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Talent<span>Bridge</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" onclick="showSection('home')">Home</a></li>
+                <!-- The About link has been removed from here -->
+                <li><a href="#" onclick="showSection('services')">Services</a></li>
+                <li><a href="#" onclick="showSection('gallery')">Gallery</a></li>
+                <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Sections -->
+    <main>
+        
+<!-- Home Page Section (Merged & Reordered) -->
+        <section id="home" class="content-section active">
+            
+            <!-- 1. About Section Content at the Top -->
+            <div class="about-content-block" style="margin-bottom: 40px; margin-top: 20px;">
+                <h2>About TalentBridge</h2>
+                <h4>Building Connections. Creating Opportunities.</h4>
+<p>At FreelanceHub, we believe every skill deserves a platform and every idea deserves the right talent. Our platform bridges the gap between skilled freelancers and clients by providing a seamless way to discover, collaborate, and grow together.</p><p>From startups to individuals, we empower users to turn ideas into successful projects.</p>
+                <div class="about-cards">
+                    <div class="card">
+                        <h3>Our Vision</h3>
+                        <p>To empower student freelancers to earn while building up their portfolios.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Our Value</h3>
+                        <p>Providing high-quality services at cost-effective market prices.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Integrated Value Proposition Banner Image (New Addition) -->
+            <div class="promo-banner-container">
+                <img src="make-it-happen.jpg" alt="Make it all happen with freelancers" class="promo-banner-img">
+            </div>
+
+            <!-- 3. Hero Section with Search Option Below Banner -->
+            <div class="hero"><p>
+                <h1>Find the Perfect Freelance Services for Your Business</h1>
+                <p>Bridge the gap between talented college students and real-world clients.</p>
+                
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search services (e.g., Web Development, Design)...">
+                    <button onclick="searchServices()">Search</button>
+                </div>
+            </div>
+
+            <!-- Image Slider Component -->
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <img src="https://picsum.photos/id/1/800/400" alt="Web Development Work">
+                        <div class="slide-caption">Web Development Services</div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://picsum.photos/id/180/800/400" alt="Graphic Design Work">
+                        <div class="slide-caption">UI/UX & Graphic Design</div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://picsum.photos/id/20/800/400" alt="Content Writing Work">
+                        <div class="slide-caption">Digital Marketing & SEO</div>
+                    </div>
+                </div>
+                <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+        </section>
+
+       <!-- Services/Products Page Section -->
+        <section id="services" class="content-section">
+            <h2>Available Services</h2>
+            <div class="services-grid" id="servicesGrid">
+                
+                <!-- Web Development -->
+                <div class="service-item" data-name="web development programming coding">
+                    <img src="web-dev.jpg" alt="Web Development Service" class="service-img">
+                    <h3>Web Development</h3>
+                    <p>Custom HTML/CSS/JavaScript sites, responsive portfolios, and landing pages.</p>
+                                        <button class="service-btn" onclick="showSection('contact')">Request Service</button>
+                </div>
+
+                <!-- Graphic Design -->
+                <div class="service-item" data-name="graphic design ui ux logo">
+                    <img src="graphic-design.jpg" alt="Graphic Design Service" class="service-img">
+                    <h3>Graphic Design</h3>
+                    <p>Logos, branding kits, UI/UX mockups, and social media post creatives.</p>
+                    
+                    <button class="service-btn" onclick="showSection('contact')">Request Service</button>
+                </div>
+
+                <!-- Content Writing -->
+                <div class="service-item" data-name="content writing seo blogging">
+                    <img src="content-writing.jpg" alt="Content Writing Service" class="service-img">
+                    <h3>Content Writing</h3>
+                    <p>SEO optimized blog posts, technical documentation, and copywriting.</p>
+                    
+                    <button class="service-btn" onclick="showSection('contact')">Request Service</button>
+                </div>
+
+                <!-- Mobile App Dev -->
+                <div class="service-item" data-name="app development mobile android ios">
+                    <img src="mobile-app.jpg" alt="Mobile App Dev Service" class="service-img">
+                    <h3>Mobile App Dev</h3>
+                    <p>Cross-platform mobile applications tailored for your startup needs.</p>
+                    
+                    <button class="service-btn" onclick="showSection('contact')">Request Service</button>
+                </div>
+
+                <!-- Sales & Marketing -->
+                <div class="service-item" data-name="sales marketing social media advertising campaigns growth">
+                    <img src="image_881ce4.png" alt="Sales and Marketing Service" class="service-img">
+                    <h3>Sales & Marketing</h3>
+                    <p>Lead generation, email outreach setups, and organic social media growth strategies.</p>
+                    
+                    <button class="service-btn" onclick="showSection('contact')">Request Service</button>
+                </div>
+
+                <!-- Legal Help -->
+                <div class="service-item" data-name="legal help advisor contract drafting compliance regulations">
+                    <img src="image_881da5.png" alt="Legal Help Service" class="service-img">
+                    <h3>Legal Help</h3>
+                    <p>Freelance contracts, terms of service agreements, and startup compliance reviews.</p>
+                    
+                    <button class="service-btn" onclick="showSection('contact')">Request Service</button>
+                </div>
+
+                <!-- Finance & Accounting -->
+                <div class="service-item" data-name="finance accounting bookkeeping taxes budgeting sheet">
+                    <img src="image_8820a4.jpg" alt="Finance and Accounting Service" class="service-img">
+                    <h3>Finance & Accounting</h3>
+                    <p>Bookkeeping, Excel template automation, tax estimation, and startup financial modeling.</p>
+                                        <button class="service-btn" onclick="showSection('contact')">Request Service</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="content-section">
+            <h2>Our Project Portfolio Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://picsum.photos/id/10/300/200" alt="Project 1"><p>E-commerce UI</p></div>
+                <div class="gallery-item"><img src="https://picsum.photos/id/48/300/200" alt="Project 2"><p>Dashboard Layout</p></div>
+                <div class="gallery-item"><img src="https://picsum.photos/id/60/300/200" alt="Project 3"><p>Branding Concept</p></div>
+                <div class="gallery-item"><img src="https://picsum.photos/id/160/300/200" alt="Project 4"><p>Mobile UI Kit</p></div>
+            </div>
+        </section>
+
+       <!-- Contact Form Section -->
+        <section id="contact" class="content-section">
+            <div class="contact-header">
+                <h2>Let's Work Together</h2>
+                <p>Have a project in mind? Fill out the form below or reach out directly.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                
+                <!-- Left Side: Professional Contact Info -->
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>Email:</strong> talentbridge@gmail.com</p>
+                    <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+                    
+                    
+                    <div class="business-hours">
+                        <h4>Business Hours</h4>
+                        <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+
+                <!-- Right Side: The Form -->
+                <div class="contact-form-box">
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        
+                        <!-- New Dropdown for Services -->
+                        <div class="form-group">
+                            <label for="serviceType">Service Required *</label>
+                            <select id="serviceType">
+				<option value="other">Other / Not Sure</option>
+                                <option value="web">Web Development</option>
+                                <option value="design">Graphic Design</option>
+                                <option value="writing">Content Writing</option>
+				<option value="app">Mobile App Development</option>
+                                <option value="marketing">Sales & Marketing</option>
+                                <option value="legal">Legal Help</option>
+				<option value="finance">Finance & Accounting</option>
+                                
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" placeholder="Enter your name">
+                            <span class="error-msg" id="nameError">Name must be at least 3 characters.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="text" id="email" placeholder="Enter your email">
+                            <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Project Requirements *</label>
+                            <textarea id="message" rows="4" placeholder="Describe your project details..."></textarea>
+                            <span class="error-msg" id="messageError">Message cannot be empty.</span>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Existing Local Storage Panel -->
+            <div class="storage-panel">
+                <h3>Submitted Form Data (Local Storage)</h3>
+                <p>Data persists even if you reload the browser window:</p>
+                <div id="storageDisplay" class="storage-box">No data saved yet.</div>
+                <button class="clear-btn" onclick="clearSavedData()">Clear Data</button>
+            </div>
+        </section>
+
+    </main>
+
+   <!-- Footer Component -->
+    <footer>
+        <p>&copy; 2026 TalentBridge. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
