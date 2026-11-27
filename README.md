@@ -14,7 +14,7 @@ A responsive job portal website built using HTML, CSS, and JavaScript.
 - JavaScript
 
 ## Live Demo
-https://goyalmanya216.github.io/TalentBridge/
+[https://goyalmanya216.github.io/TalentBridge/](https://manya-goyal-21.github.io/TalentBridge/)
 
 ## Author
 Manya Goyal
